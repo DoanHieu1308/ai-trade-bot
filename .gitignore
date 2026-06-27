@@ -1,0 +1,11 @@
+node_modules
+dist
+*.log
+.env
+.env*.local
+data/candles/*
+data/journal/*
+models/*
+!data/candles/.gitkeep
+!data/journal/.gitkeep
+!models/.gitkeep
